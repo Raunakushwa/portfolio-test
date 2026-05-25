@@ -1,0 +1,6 @@
+{
+  "name": "Terminal Portfolio",
+  "description": "An interactive terminal-style developer portfolio website with a full CLI experience, fake filesystem, autocomplete, customizable themes, and responsive design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
